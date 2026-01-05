@@ -132,6 +132,7 @@ Box(modifier = Modifier.fillMaxSize()) {
                 .background(gradient)
         )
 
+
         Column(
             modifier = Modifier
                 .fillMaxSize()

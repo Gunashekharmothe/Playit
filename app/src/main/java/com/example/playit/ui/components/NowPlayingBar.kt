@@ -32,7 +32,7 @@ fun NowPlayingBar(
     viewModel: MediaPlayerViewModel,
     onPlayerClick: () -> Unit
 ) {
-    val currentSong by viewModel.currentSong.collectAsState()
+        currentSong by viewModel.currentSong.collectAsState()
     val isPlaying by viewModel.isPlaying.collectAsState()
     val progress by viewModel.progress.collectAsState()
 
